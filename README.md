@@ -50,6 +50,10 @@ Contains additional Python scripts and programming exercises.
 
 Directory: `python_script/`
 
+### 6. Basic Calculator
+
+Its display GUI calculator and do some calcultion on basic operation e.g Addition, Subtraction, Multiplication and Division
+
 ## Technologies Used
 
 - Python
